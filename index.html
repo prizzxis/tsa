@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two26 Timeline Scroll Animation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="intro">
+        <h1>The Stack We Build</h1>
+    </section>
+
+    <section class="timeline">
+        <svg class="timeline-svg" xmlns="https://www.w3.org/2000/svg">
+          <path class="timeline-track"/>
+          <path class="timeline-progress"/>
+          <circle class="timeline-anchor"/>
+        </svg>
+
+        <div class="service" data-point="2">
+            <span class="service-word service-word-left">Verson</span>
+            <div class="service-icon" data-lottie="/code.branch.json"></div>
+            <span class="service-word service-word-right">Control</span>
+        </div>
+
+        <div class="service" data-point="4">
+            <span class="service-word service-word-left">QR</span>
+            <div class="service-icon" data-lottie="/qr-codes.json"></div>
+            <span class="service-word service-word-right">Codes</span>
+        </div>
+
+        <div class="service" data-point="6">
+            <span class="service-word service-word-left">Desktop</span>
+            <div class="service-icon" data-lottie="/desktop.json"></div>
+            <span class="service-word service-word-right">Apps</span>
+        </div>
+
+        <div class="service" data-point="8">
+            <span class="service-word service-word-left">Click</span>
+            <div class="service-icon" data-lottie="/mouse.json"></div>
+            <span class="service-word service-word-right">Tracking</span>
+        </div>
+
+        <div class="service" data-point="10">
+            <span class="service-word service-word-left">Keyboard</span>
+            <div class="service-icon" data-lottie="/enter-key.json"></div>
+            <span class="service-word service-word-right">Shortcuts</span>
+        </div>
+
+        <div class="service" data-point="12">
+            <span class="service-word service-word-left">Cloud</span>
+            <div class="service-icon" data-lottie="/server.json"></div>
+            <span class="service-word service-word-right">Hosting</span>
+        </div>
+
+        <div class="service" data-point="14">
+            <span class="service-word service-word-left">Load</span>
+            <div class="service-icon" data-lottie="/load-balancer.json"></div>
+            <span class="service-word service-word-right">Balancing</span>
+        </div>
+    </section>
+
+    <section class="outro">
+        <h1>All System Running</h1>
+    </section>
+    <script src="script.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

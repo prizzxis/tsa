@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+:root{
+    --bg: #fff;
+    --accent: #188f67;
+    --accent-soft: #ddede7;
+    --icon-bg: #e9fbf5;
+    --icon-border: #cbf6e7;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Barlow Condensed', sans-serif;
+    background-color: var(--bg);
+    color: var(--accent);
+}
+
+.intro,
+.outro{
+    height: 100svh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.intro h1,
+.outro h1{
+    width: 40%;
+    min-width: 300px;
+    text-transform: uppercase;
+    font-size: clamp(4rem, 8vw, 8rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 0.8;
+    text-align: center;
+}
+
+.timeline{
+    position: relative;
+    overflow: hidden;
+}
+
+.timeline-svg{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.timeline-track,
+.timeline-progress{
+    fill: none;
+    stroke-linecap: round;
+    stroke-linecap: round;
+}
+
+.timeline-track{
+    stroke: var(--accent-soft);
+}
+
+.timeline-progress{
+    stroke: var(--accent);
+    will-change: stroke-dashoffset;
+}
+
+.timeline-anchor{
+    fill: var(--accent);
+}
+
+.service{
+    position: absolute;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+.service-word {
+    position: absolute;
+    top: 50%;
+    translate: 0 -50%;
+    text-transform: uppercase;
+    font-size: 5vw;
+    font-weight: 800;
+    letter-spacing: -0.02rem;
+    white-space: nowrap;
+    will-change: transform;
+}
+
+.service-word-left{
+    right: calc(100% + 1.25vw);
+}
+
+.service-word-right{
+    left: calc(100% + 1.25vw);
+}
+
+.service-icon{
+    width: 10vw;
+    height: 10vw;
+    background-color: var(--icon-bg);
+    border: 1.5px solid var(--icon-border);
+    border-radius: 1.5vw;
+    will-change: transform;
+    overflow: hidden;
+}
+
+@media (max-width: 1000px) {
+    .service-word {
+        font-size: 7vw;
+    }
+
+    .service-icon{
+        width: 15vw;
+        height: 15vw;
+    }
+}
